@@ -31,7 +31,7 @@
     "knip": "6.48.0",
     "oxfmt": "0.80.0",
     "oxlint": "1.95.0",
-    "oxlint-tsgolint": "7.0.2008",
+    "oxlint-tsgolint": "7.0.2009",
     "simple-git-hooks": "2.14.0",
     "sort-package-json": "4.1.0",
     "syndep": "0.2.0",
