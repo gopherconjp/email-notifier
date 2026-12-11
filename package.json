@@ -28,7 +28,7 @@
     "@cloudflare/vitest-pool-workers": "0.23.0",
     "@types/html-to-text": "9.0.4",
     "@types/node": "26.6.11",
-    "knip": "6.53.0",
+    "knip": "6.54.0",
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
