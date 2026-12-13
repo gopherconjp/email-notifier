@@ -27,7 +27,7 @@
     "@cloudflare/vite-plugin": "1.72.1",
     "@cloudflare/vitest-pool-workers": "0.23.0",
     "@types/html-to-text": "9.0.4",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "knip": "6.55.0",
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
