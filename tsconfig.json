@@ -16,5 +16,5 @@
     "noEmit": true,
     "allowImportingTsExtensions": true
   },
-  "include": ["src", "scripts", "*.ts"]
+  "include": ["src", "scripts", "*.ts", "cloudflare.config.ts", ".cloudflare/types"]
 }
