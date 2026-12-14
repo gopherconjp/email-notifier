@@ -44,5 +44,6 @@
     "post-checkout": "bun run syndep-bun",
     "post-merge": "bun run syndep-bun",
     "post-rewrite": "bun run syndep-bun"
-  }
+  },
+  "packageManager": "bun@1.4.5"
 }
