@@ -22,7 +22,7 @@ const getRest = (): REST => {
     // @discordjs/rest uses its own RequestInit/ResponseLike types, which differ
     // from Workers' fetch() types; the casts bridge the two.
     // oxlint-disable-next-line typescript/no-unsafe-type-assertion
-    makeRequest: (url, init) => fetch(url, init as RequestInit) as Promise<ResponseLike>,
+    makeRequest: (url, init) => fetch(url, init as RequestInit) as unknown as Promise<ResponseLike>,
     hashSweepInterval: 0,
     handlerSweepInterval: 0,
   });

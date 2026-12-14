@@ -17,5 +17,7 @@ reviews:
       - "mergify[bot]"
 
   path_instructions:
-    - path: ".github/workflows/autofix.yaml"
-      instructions: "Accept by design (do not report): the synac step intentionally omits the version input to always use the latest release; do not suggest pinning a version."
+    - path: "vitest.config.ts"
+      instructions: "Accept by design (do not report): cloudflareTest runs without worker config because tests import the handler directly with explicit Env fixtures and use no bindings."
+    - path: "cloudflare.config.ts"
+      instructions: "Accept by design (do not report): the worker declares no bindings because Env is an application-owned type with secrets supplied at deploy time; keep vars out of the config."

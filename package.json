@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "vp build",
-    "check": "bun -b tsc --noEmit",
+    "check": "bun run gen:cf-types && bun -b tsc --noEmit",
     "deploy": "cf deploy",
     "dev": "vp dev",
     "format": "sort-package-json && bun -b vp fmt --write",
@@ -16,7 +16,7 @@
     "lint": "bun -b vp lint --fix",
     "prepare": "simple-git-hooks",
     "test": "bun -b vp test run",
-    "test:watch": "bun -b vp test"
+    "test:watch": "bun -b vp test watch"
   },
   "dependencies": {
     "@discordjs/rest": "2.6.3",
