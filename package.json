@@ -15,6 +15,7 @@
     "knip": "bun -b knip-bun",
     "lint": "bun -b vp lint --fix",
     "prepare": "simple-git-hooks",
+    "preview": "cf previews deploy",
     "test": "bun -b vp test run",
     "test:watch": "bun -b vp test watch"
   },
