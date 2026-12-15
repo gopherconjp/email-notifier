@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "vite-plus/test";
 
 import { extractUsername, parseEmail, stripTag } from "./email.ts";
 import { buildMime, mimeStream } from "./test/fixtures.ts";
