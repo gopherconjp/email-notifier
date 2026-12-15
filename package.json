@@ -6,7 +6,7 @@
   "scripts": {
     "build": "vp build",
     "check": "bun run gen:cf-types && bun -b tsc --noEmit",
-    "deploy": "cf deploy",
+    "deploy": "cf deploy --prebuilt",
     "dev": "vp dev",
     "format": "sort-package-json && bun -b vp fmt --write",
     "gen": "bun run gen:cf-types && bun run gen:dev-vars",
