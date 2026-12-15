@@ -60,8 +60,8 @@ bun run test        # vitest (Workers runtime)
 bun run build       # vite build
 ```
 
-Cloudflare deploys on merge to `main` (see [Deployment](#deployment)); there is
-no local `deploy` script.
+Cloudflare deploys on merge to `main` via Workers Builds (see [Deployment](#deployment));
+for manual deploys run `bun run deploy` (`cf deploy`).
 
 ## Deployment
 
