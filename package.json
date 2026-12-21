@@ -35,7 +35,7 @@
     "simple-git-hooks": "2.14.0",
     "sort-package-json": "4.1.0",
     "syndep": "0.2.0",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4000",
     "vite-plus": "1.11.0",
     "vitest": "5.1.2",
