@@ -19,7 +19,7 @@
         "knip": "6.57.0",
         "simple-git-hooks": "2.14.0",
         "sort-package-json": "4.2.0",
-        "syndep": "0.2.0",
+        "syndep": "0.2.1",
         "typescript": "7.1.2",
         "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4001",
         "vite-plus": "1.11.1",
@@ -675,7 +675,7 @@
 
     "supports-color": ["supports-color@10.2.2", "", {}, "sha512-SS+jx45GF1QjgEXQx4NJZV9ImqmO2NPz5FNsIHrsDjh2YsHnawpan7SNQ1o8NuhrbHZy9AZhIoCUiCeaW/C80g=="],
 
-    "syndep": ["syndep@0.2.0", "", { "bin": { "syndep": "dist/bin/syndep.mjs", "syndep-bun": "dist/bin/syndep-bun.mjs" } }, "sha512-JP94XZYDwtcRq/FmDj/mW4jNIQLTXcheT2bKthxVLDA9y9E8ytYUIqq+fH4iGd5Y1I8OimMHA4PimwYlpLCLEA=="],
+    "syndep": ["syndep@0.2.1", "", { "bin": { "syndep": "dist/bin/syndep.mjs", "syndep-bun": "dist/bin/syndep-bun.mjs" } }, "sha512-m0CcMDzVh73RmxgKIr5UwHQPp3MgVa87oxyFUBjBCm5/EMTqsnpzf6aKPda51HsBfEOoIR2sQ6Vq0plK5FS5dQ=="],
 
     "tinybench": ["tinybench@6.2.5", "", {}, "sha512-b/8GRMdnY4cqkfCLyaFpTGIv1qwfi3oT0mWaepwT++6Z/ZrYehNfZZ2JDKVLKGhNoEkS3IIB1ELtCT0XS5DtOA=="],
 
